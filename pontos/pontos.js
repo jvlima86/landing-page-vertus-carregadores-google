@@ -3,7 +3,7 @@
    SEM nomes, telefones, links de anúncio ou nota interna. aluguel null = "Em negociação".
    aprox: true = pino pela rua/bairro (endereço sem número ou sem pin exato).
    cat: vaga (dono ofereceu a vaga) · aluguel (imóvel anunciado) · parceria (centro comercial).
-   Fonte: levantamento de 25/11/2026. */
+   Fonte: levantamento de 25/11/2026; vagas atualizadas em 01/12/2026 com os pontos informados pelos leads. */
 window.PONTOS = [
  {
   "id": "v01",
@@ -257,6 +257,424 @@ window.PONTOS = [
   "lat": -4.461513,
   "lng": -37.799008,
   "aprox": false
+ },
+ {
+  "id": "v24",
+  "cat": "vaga",
+  "titulo": "Garagem residencial",
+  "local": "Jangurussu · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Dono do imóvel oferece 1 vaga",
+  "lat": -3.833386,
+  "lng": -38.523626,
+  "aprox": true
+ },
+ {
+  "id": "v25",
+  "cat": "vaga",
+  "titulo": "Academia",
+  "local": "Édson Queiroz · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Rua José Mário Mamede",
+  "lat": -3.78844,
+  "lng": -38.477962,
+  "aprox": false
+ },
+ {
+  "id": "v26",
+  "cat": "vaga",
+  "titulo": "Assistência técnica de informática",
+  "local": "Álvaro Weyne · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Dono do local oferece vaga para o eletroposto",
+  "lat": -3.713167,
+  "lng": -38.56632,
+  "aprox": false
+ },
+ {
+  "id": "v27",
+  "cat": "vaga",
+  "titulo": "Posto de combustível",
+  "local": "Piracicaba · Santa Quitéria",
+  "aluguel": null,
+  "detalhe": "Posto em esquina",
+  "lat": -4.33435,
+  "lng": -40.154091,
+  "aprox": true
+ },
+ {
+  "id": "v28",
+  "cat": "vaga",
+  "titulo": "Edifício",
+  "local": "Aldeota · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Av. Barão de Studart",
+  "lat": -3.735205,
+  "lng": -38.506581,
+  "aprox": false
+ },
+ {
+  "id": "v29",
+  "cat": "vaga",
+  "titulo": "Imóvel comercial",
+  "local": "Ponta Negra · Natal/RN",
+  "aluguel": null,
+  "detalhe": "Na Av. Ponta Negra",
+  "lat": -5.868984,
+  "lng": -35.182301,
+  "aprox": true
+ },
+ {
+  "id": "v30",
+  "cat": "vaga",
+  "titulo": "Garagem de loja de roupas",
+  "local": "Palmácia",
+  "aluguel": null,
+  "detalhe": "Ao lado de uma farmácia",
+  "lat": -4.148495,
+  "lng": -38.84476,
+  "aprox": false
+ },
+ {
+  "id": "v31",
+  "cat": "vaga",
+  "titulo": "Faculdade",
+  "local": "Centro · Horizonte",
+  "aluguel": null,
+  "detalhe": "Na Rua Ciro Bilhar",
+  "lat": -4.105412,
+  "lng": -38.49556,
+  "aprox": false
+ },
+ {
+  "id": "v32",
+  "cat": "vaga",
+  "titulo": "Comércio na BR-116",
+  "local": "Pacajus",
+  "aluguel": null,
+  "detalhe": "Às margens da BR-116, km 50",
+  "lat": -4.156642,
+  "lng": -38.481935,
+  "aprox": true
+ },
+ {
+  "id": "v33",
+  "cat": "vaga",
+  "titulo": "Clínica com estacionamento",
+  "local": "Dionísio Torres · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Estacionamento descoberto na frente",
+  "lat": -3.748919,
+  "lng": -38.499835,
+  "aprox": false
+ },
+ {
+  "id": "v34",
+  "cat": "vaga",
+  "titulo": "Farmácia",
+  "local": "Montese · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Av. dos Expedicionários",
+  "lat": -3.766654,
+  "lng": -38.541953,
+  "aprox": false
+ },
+ {
+  "id": "v35",
+  "cat": "vaga",
+  "titulo": "Supermercado",
+  "local": "São Bernardo · Tauá",
+  "aluguel": null,
+  "detalhe": "Dono do local oferece vaga para o eletroposto",
+  "lat": -6.0032,
+  "lng": -40.2928,
+  "aprox": true
+ },
+ {
+  "id": "v36",
+  "cat": "vaga",
+  "titulo": "Imóvel",
+  "local": "Siupé · São Gonçalo do Amarante",
+  "aluguel": null,
+  "detalhe": "Na Rua Pedro Gomes",
+  "lat": -3.535905,
+  "lng": -38.944931,
+  "aprox": true
+ },
+ {
+  "id": "v37",
+  "cat": "vaga",
+  "titulo": "Centro automotivo",
+  "local": "Eusébio",
+  "aluguel": null,
+  "detalhe": "Na Av. Coronel Cícero de Sá",
+  "lat": -3.897096,
+  "lng": -38.454788,
+  "aprox": true
+ },
+ {
+  "id": "v38",
+  "cat": "vaga",
+  "titulo": "Lava-jato",
+  "local": "Granja Lisboa · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Dono do local oferece vaga para o eletroposto",
+  "lat": -3.776193,
+  "lng": -38.612601,
+  "aprox": false
+ },
+ {
+  "id": "v39",
+  "cat": "vaga",
+  "titulo": "Imóvel",
+  "local": "Carlito Pamplona · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Rua Engenheiro João Nogueira",
+  "lat": -3.717983,
+  "lng": -38.563827,
+  "aprox": true
+ },
+ {
+  "id": "v40",
+  "cat": "vaga",
+  "titulo": "Condomínio residencial",
+  "local": "Eusébio",
+  "aluguel": null,
+  "detalhe": "Recarga para os moradores",
+  "lat": -3.873459,
+  "lng": -38.472675,
+  "aprox": false
+ },
+ {
+  "id": "v41",
+  "cat": "vaga",
+  "titulo": "Imóvel",
+  "local": "Parque Guadalajara · Caucaia",
+  "aluguel": null,
+  "detalhe": "Dono do local oferece vaga para o eletroposto",
+  "lat": -3.76408,
+  "lng": -38.618378,
+  "aprox": true
+ },
+ {
+  "id": "v42",
+  "cat": "vaga",
+  "titulo": "Terreno",
+  "local": "Timbú · Eusébio",
+  "aluguel": null,
+  "detalhe": "Na Estrada do Fio",
+  "lat": -3.854115,
+  "lng": -38.455618,
+  "aprox": true
+ },
+ {
+  "id": "v43",
+  "cat": "vaga",
+  "titulo": "Loja de veículos",
+  "local": "Areias · Iguatu",
+  "aluguel": null,
+  "detalhe": "Na Av. Carlos Roberto Costa",
+  "lat": -6.35581,
+  "lng": -39.306886,
+  "aprox": true
+ },
+ {
+  "id": "v44",
+  "cat": "vaga",
+  "titulo": "Condomínio com 480 unidades",
+  "local": "Itambé · Caucaia",
+  "aluguel": null,
+  "detalhe": "Recarga para os moradores",
+  "lat": -3.702064,
+  "lng": -38.644121,
+  "aprox": true
+ },
+ {
+  "id": "v45",
+  "cat": "vaga",
+  "titulo": "Prédio comercial de esquina",
+  "local": "Vieiralves · Manaus/AM",
+  "aluguel": null,
+  "detalhe": "Lojas e escritórios",
+  "lat": -3.108471,
+  "lng": -60.017373,
+  "aprox": true
+ },
+ {
+  "id": "v46",
+  "cat": "vaga",
+  "titulo": "Açaiteria",
+  "local": "Dom Lustosa · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Rua Monsenhor Hipólito Brasil",
+  "lat": -3.755066,
+  "lng": -38.585713,
+  "aprox": false
+ },
+ {
+  "id": "v47",
+  "cat": "vaga",
+  "titulo": "Academia de tênis",
+  "local": "Luciano Cavalcante · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Rua Gen. Caiado de Castro",
+  "lat": -3.786497,
+  "lng": -38.489056,
+  "aprox": false
+ },
+ {
+  "id": "v48",
+  "cat": "vaga",
+  "titulo": "Estacionamento de restaurante",
+  "local": "Parque Araxá · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Rua Azevedo Bolão",
+  "lat": -3.7372,
+  "lng": -38.560353,
+  "aprox": true
+ },
+ {
+  "id": "v49",
+  "cat": "vaga",
+  "titulo": "Shopping center",
+  "local": "Vila do Atlântico · Lauro de Freitas/BA",
+  "aluguel": null,
+  "detalhe": "Na Av. Praia de Itapoan",
+  "lat": -12.885678,
+  "lng": -38.301554,
+  "aprox": false
+ },
+ {
+  "id": "v50",
+  "cat": "vaga",
+  "titulo": "Centro automotivo",
+  "local": "Messejana · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Estrada Barão de Aquiraz",
+  "lat": -3.83774,
+  "lng": -38.487806,
+  "aprox": true
+ },
+ {
+  "id": "v51",
+  "cat": "vaga",
+  "titulo": "Padaria",
+  "local": "São Gonçalo do Amarante",
+  "aluguel": null,
+  "detalhe": "Dono do local oferece vaga para o eletroposto",
+  "lat": -3.554586,
+  "lng": -38.831894,
+  "aprox": false
+ },
+ {
+  "id": "v52",
+  "cat": "vaga",
+  "titulo": "Centro comercial",
+  "local": "Porto das Dunas · Aquiraz",
+  "aluguel": null,
+  "detalhe": "Na CE-025",
+  "lat": -3.847729,
+  "lng": -38.396651,
+  "aprox": false
+ },
+ {
+  "id": "v53",
+  "cat": "vaga",
+  "titulo": "Lava-jato",
+  "local": "Jangurussu · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Av. Governador Leonel Brizola",
+  "lat": -3.832215,
+  "lng": -38.526397,
+  "aprox": false
+ },
+ {
+  "id": "v54",
+  "cat": "vaga",
+  "titulo": "Imóvel",
+  "local": "Monte Castelo · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Rua Antônio Drumond",
+  "lat": -3.728463,
+  "lng": -38.54888,
+  "aprox": true
+ },
+ {
+  "id": "v55",
+  "cat": "vaga",
+  "titulo": "Academia de lutas",
+  "local": "Bonsucesso · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Rua São João",
+  "lat": -3.773007,
+  "lng": -38.594003,
+  "aprox": true
+ },
+ {
+  "id": "v56",
+  "cat": "vaga",
+  "titulo": "Residência",
+  "local": "Jardim Iracema · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Proprietária oferece vaga",
+  "lat": -3.721364,
+  "lng": -38.583806,
+  "aprox": true
+ },
+ {
+  "id": "v57",
+  "cat": "vaga",
+  "titulo": "Oficina automotiva",
+  "local": "Damas · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Rua Major Weyne",
+  "lat": -3.741252,
+  "lng": -38.552559,
+  "aprox": true
+ },
+ {
+  "id": "v58",
+  "cat": "vaga",
+  "titulo": "Área do Sindicato dos Taxistas",
+  "local": "Salvador/BA",
+  "aluguel": null,
+  "detalhe": "Na Av. General Graça Lessa",
+  "lat": -12.985359,
+  "lng": -38.496628,
+  "aprox": false
+ },
+ {
+  "id": "v59",
+  "cat": "vaga",
+  "titulo": "Conveniência e lavanderia",
+  "local": "Aeroporto · Tefé/AM",
+  "aluguel": null,
+  "detalhe": "Na Estrada do Aeroporto",
+  "lat": -3.348861,
+  "lng": -64.711035,
+  "aprox": true
+ },
+ {
+  "id": "v60",
+  "cat": "vaga",
+  "titulo": "Imóvel",
+  "local": "Siqueira · Fortaleza",
+  "aluguel": null,
+  "detalhe": "Na Av. Osório de Paiva",
+  "lat": -3.818364,
+  "lng": -38.615474,
+  "aprox": true
+ },
+ {
+  "id": "v61",
+  "cat": "vaga",
+  "titulo": "Posto de combustível",
+  "local": "Centro · Ipaporanga",
+  "aluguel": null,
+  "detalhe": "Dono do local oferece vaga para o eletroposto",
+  "lat": -4.904779,
+  "lng": -40.762065,
+  "aprox": true
  },
  {
   "id": "a01",
