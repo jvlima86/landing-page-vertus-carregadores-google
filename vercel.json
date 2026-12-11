@@ -129,6 +129,7 @@
       "source": "/energia",
       "destination": "/energia.html"
     },
+    {"source":"/desconto","destination":"/desconto.html"},
     {
       "source": "/pontos",
       "destination": "/pontos/index.html"
