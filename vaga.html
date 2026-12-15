@@ -159,6 +159,23 @@ fbq('track','PageView');
   var utm = {};
   ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'fbclid', 'gclid'].forEach(function (k) { if (params.get(k)) utm[k] = params.get(k); });
 
+  /* ════════ CRM Vertus: lead em paralelo, sem esperar resposta ════════
+     text/plain = requisição simples (sem preflight CORS): não atrasa o WhatsApp.
+     fbc/fbp (cookies do Meta Pixel) + event_id do Lead: usados pela Conversions
+     API do CRM para casar o lead com o clique e não duplicar o evento do pixel. */
+  var CRM_URL = 'https://crm-vertus.vercel.app/api/lead';
+  function cookie(n) { var m = document.cookie.match('(?:^|; )' + n + '=([^;]*)'); return m ? decodeURIComponent(m[1]) : ''; }
+  function metaIds() {
+    var fbc = cookie('_fbc');
+    if (!fbc && utm.fbclid) fbc = 'fb.1.' + Date.now() + '.' + utm.fbclid;
+    return { fbc: fbc || undefined, fbp: cookie('_fbp') || undefined };
+  }
+  function enviarCRM(dados) {
+    try {
+      fetch(CRM_URL, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: JSON.stringify(dados) }).catch(function () {});
+    } catch (_) {}
+  }
+
   var resp = {};
   var atual = 0;
   var aberto = 0;
@@ -254,7 +271,16 @@ fbq('track','PageView');
       try {
         fetch(SHEET_URL, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(dados) }).catch(function () {});
       } catch (_) {}
-      if (window.fbq) window.fbq('track', 'Lead', { content_name: 'aluguel-vaga' });
+      var eventId = 'lead.' + Date.now() + '.' + Math.random().toString(36).slice(2, 10);
+      enviarCRM(Object.assign({
+        phone: resp.tel, name: resp.nome, sourceName: 'Meta Ads · Vaga',
+        fields: {
+          'Tipo do imóvel': resp.tipo || '', 'Endereço': resp.endereco, 'Bairro': resp.bairro, 'Cidade': resp.cidade,
+          'Interesse': 'Aluguel de vaga', 'Origem': 'Landing vertus-mob.com/vaga'
+        },
+        referrer: document.referrer || undefined, landing_page: location.href, event_id: eventId
+      }, utm, metaIds()));
+      if (window.fbq) window.fbq('track', 'Lead', { content_name: 'aluguel-vaga' }, { eventID: eventId });
       if (window.gtag) window.gtag('event', 'conversion', { send_to: 'AW-17006818606' });
     }
     // dá tempo do envio sair antes de trocar de página
