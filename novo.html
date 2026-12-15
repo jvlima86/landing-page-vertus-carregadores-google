@@ -241,6 +241,17 @@ fbq('track','PageView');
       '\nInvestimento: ' + (resp.investimento || '-') + '\nPrazo: ' + (resp.prazo || '-');
   }
 
+  // Lead só 1× por WhatsApp (30 dias): quem volta do WhatsApp e reenvia o formulário não vira um 2º Lead no pixel
+  // nem uma 2ª conversão no Google — era uma das causas do pixel contando em dobro (15/12/2026).
+  function leadJaContado(tel) {
+    try {
+      var d = tel.replace(/\D/g, ''), v = JSON.parse(localStorage.getItem('vm_lead_ok') || 'null');
+      if (v && v.tel === d && Date.now() - v.t < 30 * 864e5) return true;
+      localStorage.setItem('vm_lead_ok', JSON.stringify({ tel: d, t: Date.now() }));
+    } catch (_) {}
+    return false;
+  }
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (passos[atual].dataset.campo !== 'contato' || enviado) return;
@@ -273,8 +284,10 @@ fbq('track','PageView');
         },
         referrer: document.referrer || undefined, landing_page: location.href, event_id: eventId
       }, utm, metaIds()));
-      if (window.fbq) { window.fbq('track', 'Lead', { content_name: 'formulario-eletroposto' }, { eventID: eventId }); window.fbq('track', 'Contact', { content_name: 'formulario-eletroposto' }); }
-      if (window.gtag) window.gtag('event', 'conversion', { send_to: 'AW-17006818606' });
+      if (!leadJaContado(resp.tel)) {
+        if (window.fbq) window.fbq('track', 'Lead', { content_name: 'formulario-eletroposto' }, { eventID: eventId });
+        if (window.gtag) window.gtag('event', 'conversion', { send_to: 'AW-17006818606' });
+      }
     }
     // dá tempo do envio sair antes de trocar de página
     setTimeout(function () { window.location.href = wa; }, 600);
