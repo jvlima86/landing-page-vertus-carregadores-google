@@ -123,6 +123,9 @@
       "destination": "/vaga.html"
     },
     {"source":"/valparaiso","destination":"/valparaiso.html"},
+    {"source":"/hub-fatima","destination":"/hub-fatima.html"},
+    {"source":"/salinas","destination":"/salinas.html"},
+    {"source":"/guara","destination":"/guara.html"},
     {"source":"/black-theberge","destination":"/black-theberge.html"},
     {"source":"/black-lauro-maia","destination":"/black-lauro-maia.html"},
     {
